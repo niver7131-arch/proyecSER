@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ServiTech - Servicios Profesionales</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2>Servi<span>Tech</span></h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+    
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Soluciones Profesionales para tu Empresa</h1>
+            <p>Más de 10 años ofreciendo servicios de calidad con tecnología de punta</p>
+            <a href="#contacto" class="cta-button">Solicitar Cotización</a>
+        </div>
+    </section>
+    
+    <section id="servicios" class="servicios">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="servicios-grid">
+                <div class="servicio-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Desarrollo Web</h3>
+                    <p>Sitios web modernos y responsivos</p>
+                </div>
+                <div class="servicio-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Marketing Digital</h3>
+                    <p>Estrategias para aumentar tu presencia</p>
+                </div>
+                <div class="servicio-card">
+                    <i class="fas fa-database"></i>
+                    <h3>Bases de Datos</h3>
+                    <p>Gestión y optimización de datos</p>
+                </div>
+                <div class="servicio-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Apps Móviles</h3>
+                    <p>Desarrollo para iOS y Android</p>
+                </div>
+                <div class="servicio-card">
+                    <i class="fas fa-cloud"></i>
+                    <h3>Cloud Computing</h3>
+                    <p>Soluciones en la nube</p>
+                </div>
+                <div class="servicio-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Ciberseguridad</h3>
+                    <p>Protección de datos y sistemas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="nosotros" class="nosotros">
+        <div class="container">
+            <h2>Sobre Nosotros</h2>
+            <div class="nosotros-content">
+                <div class="nosotros-text">
+                    <h3>Comprometidos con tu éxito</h3>
+                    <p>Somos una empresa líder en soluciones tecnológicas, con un equipo de profesionales apasionados por la innovación.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h4>500+</h4>
+                            <p>Proyectos completados</p>
+                        </div>
+                        <div class="stat">
+                            <h4>200+</h4>
+                            <p>Clientes satisfechos</p>
+                        </div>
+                        <div class="stat">
+                            <h4>10+</h4>
+                            <p>Años de experiencia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="nosotros-image">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3" alt="Equipo">
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contacto" class="contacto">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <div class="contacto-content">
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>Av. Principal #123, Ciudad</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+123 456 7890</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@servitech.com</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <form id="contactForm" class="contacto-form">
+                    <div class="form-group">
+                        <input type="text" id="nombre" name="nombre" required>
+                        <label for="nombre">Nombre completo *</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Correo electrónico *</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="telefono" name="telefono">
+                        <label for="telefono">Teléfono</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="servicio" name="servicio" required>
+                            <option value="">Selecciona un servicio</option>
+                            <option value="desarrollo-web">Desarrollo Web</option>
+                            <option value="marketing-digital">Marketing Digital</option>
+                            <option value="bases-datos">Bases de Datos</option>
+                            <option value="apps-moviles">Apps Móviles</option>
+                            <option value="cloud">Cloud Computing</option>
+                            <option value="ciberseguridad">Ciberseguridad</option>
+                        </select>
+                        <label for="servicio">Servicio de interés *</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        <label for="mensaje">Mensaje *</label>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 ServiTech. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
